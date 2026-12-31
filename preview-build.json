@@ -1,0 +1,12 @@
+{
+  "purpose": "Static design previews only. No real database, credentials, email or submissions.",
+  "stable": {
+    "sourceCommit": "c14a2831ece8397882fbc58129302ab7714d480d",
+    "route": "/ARIHANT-preview/"
+  },
+  "uiCopy": {
+    "sourceCommit": "c14a2831ece8397882fbc58129302ab7714d480d",
+    "route": "/ARIHANT-preview/ui-copy/",
+    "sourceBranch": "ui-experiment"
+  }
+}
